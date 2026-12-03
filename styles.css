@@ -294,3 +294,21 @@ figcaption {
   .panel-inner { padding: 36px 20px; }
   .menu-btn { width: 100%; max-width: 280px; }
 }
+
+
+/* ====== Fotos de la sorpresa en horizontal ====== */
+.surprise-reveal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 700px;   /* más ancho para que quepan las dos */
+}
+
+.surprise-reveal .img-slot {
+  flex: 1 1 260px;    /* cada foto ocupa la mitad y se adapta */
+}
+
+.surprise-reveal .surprise-msg {
+  flex-basis: 100%;   /* el mensaje queda abajo, ocupando todo el ancho */
+}
