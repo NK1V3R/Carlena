@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlena 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Pétalos cayendo (decoración) -->
+  <div class="petals" aria-hidden="true"></div>
+
+  <!-- PORTADA -->
+  <header class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="hero-sub">Nuestro mundo se llama</p>
+      <h1 class="hero-title">Carlena</h1>
+      <p class="hero-tag">Dos nombres, una sola historia 💞</p>
+
+      <nav class="menu">
+        <button class="menu-btn" data-target="historia">Nuestra Historia</button>
+        <button class="menu-btn" data-target="momentos">Momentos Juntos</button>
+        <button class="menu-btn" data-target="sorpresa">Sorpresa</button>
+      </nav>
+    </div>
+    <div class="scroll-hint">❤</div>
+  </header>
+
+  <main>
+    <!-- NUESTRA HISTORIA -->
+    <section class="panel" id="historia">
+      <div class="panel-inner">
+        <h2 class="panel-title">Nuestra Historia</h2>
+        <span class="divider">✿</span>
+
+        <div class="story">
+          <!-- Espacio para imagen -->
+          <figure class="img-slot">
+            <div class="img-placeholder">📷 Imagen 1 — aquí va nuestra foto</div>
+            <!-- Cuando tengas la imagen, reemplaza el div de arriba por:
+                 <img src="img/historia-1.jpg" alt="Nuestra historia" /> -->
+            <figcaption>El día que todo empezó</figcaption>
+          </figure>
+
+          <div class="story-text">
+            <p>Aquí puedes escribir cómo se conocieron, ese primer momento,
+               la primera conversación... el inicio de <strong>Carlena</strong>.</p>
+            <p>Reemplaza este texto con tus propias palabras 💌</p>
+          </div>
+        </div>
+
+        <button class="back-btn" data-target="inicio">↑ Volver al inicio</button>
+      </div>
+    </section>
+
+    <!-- MOMENTOS JUNTOS -->
+    <section class="panel" id="momentos">
+      <div class="panel-inner">
+        <h2 class="panel-title">Momentos Juntos</h2>
+        <span class="divider">✿</span>
+
+        <div class="gallery">
+          <figure class="img-slot">
+            <div class="img-placeholder">📷 Foto 1</div>
+            <figcaption>Un recuerdo especial</figcaption>
+          </figure>
+          <figure class="img-slot">
+            <div class="img-placeholder">📷 Foto 2</div>
+            <figcaption>Nuestra aventura</figcaption>
+          </figure>
+          <figure class="img-slot">
+            <div class="img-placeholder">📷 Foto 3</div>
+            <figcaption>Risas juntos</figcaption>
+          </figure>
+          <figure class="img-slot">
+            <div class="img-placeholder">📷 Foto 4</div>
+            <figcaption>Un momento inolvidable</figcaption>
+          </figure>
+        </div>
+
+        <button class="back-btn" data-target="inicio">↑ Volver al inicio</button>
+      </div>
+    </section>
+
+    <!-- SORPRESA -->
+    <section class="panel" id="sorpresa">
+      <div class="panel-inner">
+        <h2 class="panel-title">Sorpresa</h2>
+        <span class="divider">✿</span>
+
+        <div class="surprise">
+          <div class="surprise-box" id="surpriseBox">
+            <button class="reveal-btn" id="revealBtn">Toca aquí 💝</button>
+          </div>
+
+          <div class="surprise-reveal" id="surpriseReveal" hidden>
+            <figure class="img-slot">
+              <div class="img-placeholder">📷 Imagen sorpresa</div>
+              <figcaption>Para ti 💕</figcaption>
+            </figure>
+            <p class="surprise-msg">
+              Escribe aquí tu mensaje sorpresa, una promesa,
+              una invitación o lo que quieras decirle ❤
+            </p>
+          </div>
+        </div>
+
+        <button class="back-btn" data-target="inicio">↑ Volver al inicio</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Hecho con 💗 para ti · <span>Carlena</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
